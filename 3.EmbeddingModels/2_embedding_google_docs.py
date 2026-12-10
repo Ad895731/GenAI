@@ -12,4 +12,4 @@ documents = [
 vectors = embedding.embed_documents(documents, output_dimensionality=768)
 
 for document, vector in zip(documents, vectors, strict=True):
-    print(f"{document} ({len(vector)} dimensions): {vector[:5]}")
+    print(f"{document} ({len(vector)} dimensions): {vector}")
