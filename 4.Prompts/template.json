@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "Summarize the research paper \"{paper_input}\".\nUse this explanation style: {style_input}.\nKeep the summary this long: {length_input}.\nExplain the main idea and why it matters. Include useful equations, code examples, or analogies where they help. If you are unsure about a detail, say so without inventing it.",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
