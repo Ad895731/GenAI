@@ -27,3 +27,6 @@ scikit-learn
 
 # CampusX Prompt UI
 streamlit
+
+# Structured Output
+pydantic[email]
